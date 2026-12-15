@@ -31,7 +31,7 @@ I like building things I use every day: my music streams from my own Navidrome s
 
 ### ✦ Experience
 
-- **Gazprom CPS** · Nov 30 – Dec 27, 2026 — production practice: data center infrastructure automation
+- **Gazprom CPS** · Nov 30 – Dec 27, 2026 — production practice: data center equipment deployment automation, server room design, weighted requirements scoring for IT procurement
 
 ---
 
