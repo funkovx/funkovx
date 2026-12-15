@@ -21,7 +21,7 @@ I like building things I use every day: my music streams from my own Navidrome s
 
 - **DevOps:** Docker, Compose, Ansible, systemd, nginx
 - **Infrastructure:** Proxmox homelab (LXC, VMs), VPS, Tailscale, self-hosted services
-- **Monitoring:** Prometheus, Grafana
+- **Monitoring:** Prometheus, Grafana, Loki
 - **Networking:** OSPF, BGP, VPN, DNS, Wireshark
 - **Security:** CTF (web, forensics, OSINT)
 - **Apps:** FastAPI backends, native macOS apps (Northkov, Wallsy)
@@ -31,6 +31,8 @@ I like building things I use every day: my music streams from my own Navidrome s
 
 ### ✦ Experience
 
+- **YooKassa “Agentic Payments with MCP” Hackathon** · 2026 · Finalist, team captain — ReD: AI sales assistant for a building-materials store with YooKassa MCP invoicing and a 1C:UNF order gateway
+- **Gazprom CPS** · 2026 — production practice: automated deployment of data center engineering infrastructure (network, monitoring) and server room equipment layout
 - **AlfaCTF 2026** · 2nd place — web, forensics, OSINT
 - **Alfa Vibecoding Hackathon** · 2026 — PII masking service for LLM requests: structured data detection and the final code audit
 - **RZD OCRV Hackathon 4.0** · 2026 — Driver Assistant: app design and the final pitch
