@@ -37,7 +37,7 @@ I like building things I use every day: my music streams from my own Navidrome s
 
 ### ✦ Hackathons & CTF
 
-- **YooKassa MCP Hackathon** · Dec 5–6, 2026 · Finalist, team captain — ReD: AI sales assistant with YooKassa payments and 1C integration
+- **YooKassa MCP Hackathon** · Dec 5–6, 2026 · Finalist, team captain — ReD: AI sales assistant with YooKassa payments and 1C integration · [Certificate](certificates/yookassa-finalist.png)
 - **Alfa Future Hackathon, AutoML track** · Oct 19–26, 2026 — AutoML agent: LLM integration, cross-validation and submission build
 - **Alfa Vibecoding Hackathon** · Sep 22–23, 2026 — PII masking service for LLM requests: structured data detection and the final code audit
 - **RZD OCRV Hackathon 4.0** · May 15–16, 2026 — Driver Assistant: app design and the final pitch
