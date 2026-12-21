@@ -41,7 +41,7 @@ I like building things I use every day: my music streams from my own Navidrome s
 - **Alfa Future Hackathon, AutoML track** · Oct 19–26, 2026 — AutoML agent: LLM integration, cross-validation and submission build
 - **Alfa Vibecoding Hackathon** · Sep 22–23, 2026 — PII masking service for LLM requests: structured data detection and the final code audit
 - **RZD OCRV Hackathon 4.0** · May 15–16, 2026 — Driver Assistant: app design and the final pitch
-- **AlfaCTF** · Apr 25, 2026 · 2nd place — web, forensics, OSINT
+- **AlfaCTF** · Apr 25, 2026 · 2nd place — web, forensics, OSINT · [Certificate](certificates/alfactf-2026.png)
 - **RZD OCRV Hackathon 3.0** · Apr 19, 2025 — Sirius Transport: 2GIS API integration and backend
 
 ---
