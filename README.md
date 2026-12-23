@@ -41,9 +41,11 @@
 ### ✦ Open source
 
 <table width="100%">
-  <tr><td width="185"><b><a href="https://github.com/TelegramMessenger/telegram-macos/pulls?q=is%3Apr+author%3Afunkovx">telegram-macos</a></b></td><td width="460">Telegram client: Linux menu, sound, GIFs · <a href="https://github.com/TelegramMessenger/telegram-macos/pull/2802">#2802</a>, <a href="https://github.com/TelegramMessenger/telegram-macos/pull/2905">#2905</a></td><td width="201" align="right" nowrap>Since Dec 23, 2026</td></tr>
-  <tr><td><b><a href="https://github.com/TelegramMessenger/Loom/pulls?q=is%3Apr+author%3Afunkovx">Loom</a></b></td><td>UI engine: notifications, clipboard · <a href="https://github.com/TelegramMessenger/Loom/pull/2663">#2663</a>, <a href="https://github.com/TelegramMessenger/Loom/pull/2694">#2694</a></td><td align="right" nowrap>Since Dec 23, 2026</td></tr>
+  <tr><td width="185"><b><a href="https://github.com/TelegramMessenger/telegram-macos">telegram-macos</a></b></td><td width="460">Telegram client: Linux and media fixes · <a href="https://github.com/TelegramMessenger/telegram-macos/pulls?q=is%3Apr+author%3Afunkovx">Pull requests</a></td><td width="201" align="right" nowrap>Since Dec 23, 2026</td></tr>
+  <tr><td><b><a href="https://github.com/TelegramMessenger/Loom">Loom</a></b></td><td>Telegram's UI engine: desktop fixes · <a href="https://github.com/TelegramMessenger/Loom/pulls?q=is%3Apr+author%3Afunkovx">Pull requests</a></td><td align="right" nowrap>Since Dec 23, 2026</td></tr>
 </table>
+
+<sub>Built with AI agents: I pick the tasks and review the results.</sub>
 
 ---
 
