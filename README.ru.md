@@ -38,6 +38,15 @@
 
 ---
 
+### ✦ Open source
+
+<table width="100%">
+  <tr><td width="185"><b><a href="https://github.com/TelegramMessenger/telegram-macos/pulls?q=is%3Apr+author%3Afunkovx">telegram-macos</a></b></td><td width="500">Клиент Telegram: меню Linux, звук, GIF · <a href="https://github.com/TelegramMessenger/telegram-macos/pull/2802">#2802</a>, <a href="https://github.com/TelegramMessenger/telegram-macos/pull/2905">#2905</a></td><td width="161" align="right" nowrap>С 23.12.2026</td></tr>
+  <tr><td><b><a href="https://github.com/TelegramMessenger/Loom/pulls?q=is%3Apr+author%3Afunkovx">Loom</a></b></td><td>UI-движок: уведомления, буфер обмена · <a href="https://github.com/TelegramMessenger/Loom/pull/2663">#2663</a>, <a href="https://github.com/TelegramMessenger/Loom/pull/2694">#2694</a></td><td align="right" nowrap>С 23.12.2026</td></tr>
+</table>
+
+---
+
 ### ✦ Стек
 
 <table width="100%">
@@ -76,8 +85,6 @@
 </table>
 
 <sub>Также работал с: Loki · systemd · QEMU/KVM · SQLite · Cisco Packet Tracer · RAG · JUnit 5 · Playwright · Selenium · TypeScript / React · Flask · Redis · Kubernetes · GitHub Actions · Jenkins · Lua · C#</sub>
-
-<sub>Open source: патчи в Telegram ([telegram-macos](https://github.com/TelegramMessenger/telegram-macos/pull/2802), [Loom](https://github.com/TelegramMessenger/Loom))</sub>
 
 ---
 
