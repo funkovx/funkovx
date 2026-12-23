@@ -27,10 +27,12 @@
 <summary>More hackathons</summary>
 <br>
 
-- **Alfa Future, AutoML track** · Oct 19–26, 2026 · AutoML agent: LLM integration, cross-validation and submission build
-- **Alfa Vibecoding** · Sep 22–23, 2026 · PII masking service for LLM requests: structured data detection and the final code audit
-- **RZD OCRV 4.0** · May 15–16, 2026 · Driver Assistant: app design and the final pitch
-- **RZD OCRV 3.0** · Apr 19, 2025 · Sirius Transport: 2GIS API integration and backend
+<table width="100%">
+  <tr><td width="185"><b>Alfa Future</b></td><td width="440">AutoML agent: LLM integration, cross-validation</td><td width="221" align="right" nowrap>Oct 19–26, 2026</td></tr>
+  <tr><td><b>Alfa Vibecoding</b></td><td>PII masking for LLM requests: detection, code audit</td><td align="right" nowrap>Sep 22–23, 2026</td></tr>
+  <tr><td><b>RZD OCRV 4.0</b></td><td>Driver Assistant: app design, final pitch</td><td align="right" nowrap>May 15–16, 2026</td></tr>
+  <tr><td><b>RZD OCRV 3.0</b></td><td>Sirius Transport: 2GIS API integration, backend</td><td align="right" nowrap>Apr 19, 2025</td></tr>
+</table>
 
 </details>
 
