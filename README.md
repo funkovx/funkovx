@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner.gif" alt="funkovx" width="100%">
+  <img src="assets/header.gif" alt="funkovx" width="100%">
 </p>
 
 <h1 align="center">Hi, I'm Roman ✦</h1>
@@ -18,7 +18,7 @@
 ### ✦ Highlights
 
 <table width="100%">
-  <tr><td width="22%"><b>Gazprom CPS</b></td><td>Practice: data center automation, server room design</td><td align="right" nowrap>Nov 30 – Dec 27, 2026</td></tr>
+  <tr><td width="185"><b>Gazprom CPS</b></td><td width="440">Practice: data center automation, server room design</td><td width="221" align="right" nowrap>Nov 30 – Dec 27, 2026</td></tr>
   <tr><td><b>YooKassa MCP</b></td><td>Finalist, team captain: <a href="https://github.com/funkovx/mcp-yookassa">ReD</a>, AI sales agent · <a href="certificates/yookassa-finalist.png">Certificate</a></td><td align="right" nowrap>Dec 5–6, 2026</td></tr>
   <tr><td><b>AlfaCTF</b></td><td>2nd place: web, forensics, OSINT · <a href="certificates/alfactf-2026.png">Certificate</a></td><td align="right" nowrap>Apr 25, 2026</td></tr>
 </table>
@@ -39,7 +39,7 @@
 ### ✦ Tech stack
 
 <table width="100%">
-  <tr><td width="22%"><b>Infrastructure</b></td><td>
+  <tr><td width="185"><b>Infrastructure</b></td><td width="661">
     <img src="assets/stack/linux.svg" alt="Linux">
     <img src="assets/stack/docker.svg" alt="Docker">
     <img src="assets/stack/ansible.svg" alt="Ansible">

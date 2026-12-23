@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner.gif" alt="funkovx" width="100%">
+  <img src="assets/header.gif" alt="funkovx" width="100%">
 </p>
 
 <h1 align="center">Привет, я Роман ✦</h1>
@@ -18,7 +18,7 @@
 ### ✦ Главное
 
 <table width="100%">
-  <tr><td width="22%"><b>Газпром ЦПС</b></td><td>Практика: автоматизация ЦОД, проектирование серверной</td><td align="right" nowrap>30.11 – 27.12.2026</td></tr>
+  <tr><td width="185"><b>Газпром ЦПС</b></td><td width="500">Практика: автоматизация ЦОД, проектирование серверной</td><td width="161" align="right" nowrap>30.11 – 27.12.2026</td></tr>
   <tr><td><b>Хакатон ЮKassa</b></td><td>Финалист, капитан: ИИ-продавец <a href="https://github.com/funkovx/mcp-yookassa">ReD</a> · <a href="certificates/yookassa-finalist.png">Сертификат</a></td><td align="right" nowrap>5–6.12.2026</td></tr>
   <tr><td><b>AlfaCTF</b></td><td>2 место: web, forensics, OSINT · <a href="certificates/alfactf-2026.png">Сертификат</a></td><td align="right" nowrap>25.04.2026</td></tr>
 </table>
@@ -39,7 +39,7 @@
 ### ✦ Стек
 
 <table width="100%">
-  <tr><td width="22%"><b>Инфраструктура</b></td><td>
+  <tr><td width="185"><b>Инфраструктура</b></td><td width="661">
     <img src="assets/stack/linux.svg" alt="Linux">
     <img src="assets/stack/docker.svg" alt="Docker">
     <img src="assets/stack/ansible.svg" alt="Ansible">
