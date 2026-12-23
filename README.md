@@ -1,95 +1,85 @@
 <p align="center">
-  <a href="README.ru.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-555?style=flat-square" alt="Русская версия"></a>
+  <a href="README.ru.md"><img src="assets/stack/lang-ru.svg" alt="Русская версия"></a>
 </p>
 
 <p align="center">
-  <img src="assets/banner.svg" alt="funkovx" width="100%">
+  <img src="assets/banner.gif" alt="funkovx" width="100%">
 </p>
 
 <h1 align="center">Hi, I'm Roman ✦</h1>
 
 <p align="center">
-  Network and systems administration student at Sirius University.<br>
-  DevOps, infrastructure and networking.
+  Network and systems administration student at Sirius University, heading into DevOps.<br>
+  I run my own servers, solve CTFs and write macOS apps.
 </p>
 
 ---
 
-### ✦ About me
+### ✦ Highlights
 
-I like building things I use every day: my music streams from my own Navidrome server to a macOS client I wrote, and my class schedule comes from a parser I host myself. Daily drivers are macOS and Arch with Hyprland.
+<table width="100%">
+  <tr><td width="22%"><b>Gazprom CPS</b></td><td>Practice: data center automation, server room design</td><td align="right" nowrap>Nov 30 – Dec 27, 2026</td></tr>
+  <tr><td><b>YooKassa MCP</b></td><td>Finalist, team captain: <a href="https://github.com/funkovx/mcp-yookassa">ReD</a>, AI sales agent · <a href="certificates/yookassa-finalist.png">Certificate</a></td><td align="right" nowrap>Dec 5–6, 2026</td></tr>
+  <tr><td><b>AlfaCTF</b></td><td>2nd place: web, forensics, OSINT · <a href="certificates/alfactf-2026.png">Certificate</a></td><td align="right" nowrap>Apr 25, 2026</td></tr>
+</table>
 
-- **DevOps:** Docker, Compose, Ansible, systemd, nginx
-- **Infrastructure:** Proxmox homelab (LXC, VMs), VPS, Tailscale, self-hosted services
-- **Monitoring:** Prometheus, Grafana, Loki
-- **Networking:** OSPF, BGP, VPN, DNS, Wireshark
-- **Security:** CTF (web, forensics, OSINT)
-- **Apps:** FastAPI backends, native macOS apps (Northkov, Wallsy)
-- **AI agents:** RAG, Langflow, Claude integrations
+<details>
+<summary>More hackathons</summary>
+<br>
 
----
+- **Alfa Future, AutoML track** · Oct 19–26, 2026 · AutoML agent: LLM integration, cross-validation and submission build
+- **Alfa Vibecoding** · Sep 22–23, 2026 · PII masking service for LLM requests: structured data detection and the final code audit
+- **RZD OCRV 4.0** · May 15–16, 2026 · Driver Assistant: app design and the final pitch
+- **RZD OCRV 3.0** · Apr 19, 2025 · Sirius Transport: 2GIS API integration and backend
 
-### ✦ Experience
-
-- **Gazprom CPS** · Nov 30 – Dec 27, 2026 — production practice: data center equipment deployment automation, server room design, weighted requirements scoring for IT procurement
-
----
-
-### ✦ Hackathons & CTF
-
-- **YooKassa MCP Hackathon** · Dec 5–6, 2026 · Finalist, team captain — ReD: AI sales assistant with YooKassa payments and 1C integration · [Certificate](certificates/yookassa-finalist.png)
-- **Alfa Future Hackathon, AutoML track** · Oct 19–26, 2026 — AutoML agent: LLM integration, cross-validation and submission build
-- **Alfa Vibecoding Hackathon** · Sep 22–23, 2026 — PII masking service for LLM requests: structured data detection and the final code audit
-- **RZD OCRV Hackathon 4.0** · May 15–16, 2026 — Driver Assistant: app design and the final pitch
-- **AlfaCTF** · Apr 25, 2026 · 2nd place — web, forensics, OSINT · [Certificate](certificates/alfactf-2026.png)
-- **RZD OCRV Hackathon 3.0** · Apr 19, 2025 — Sirius Transport: 2GIS API integration and backend
+</details>
 
 ---
 
 ### ✦ Tech stack
 
-**Languages**<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white">
+<table width="100%">
+  <tr><td width="22%"><b>Infrastructure</b></td><td>
+    <img src="assets/stack/linux.svg" alt="Linux">
+    <img src="assets/stack/docker.svg" alt="Docker">
+    <img src="assets/stack/ansible.svg" alt="Ansible">
+    <img src="assets/stack/proxmox.svg" alt="Proxmox">
+    <img src="assets/stack/nginx.svg" alt="nginx">
+    <img src="assets/stack/prometheus.svg" alt="Prometheus">
+    <img src="assets/stack/grafana.svg" alt="Grafana">
+  </td></tr>
+  <tr><td><b>Networking</b></td><td>
+    <img src="assets/stack/ospf.svg" alt="OSPF">
+    <img src="assets/stack/bgp.svg" alt="BGP">
+    <img src="assets/stack/vpn.svg" alt="VPN">
+    <img src="assets/stack/dns.svg" alt="DNS">
+    <img src="assets/stack/tailscale.svg" alt="Tailscale">
+    <img src="assets/stack/wireshark.svg" alt="Wireshark">
+  </td></tr>
+  <tr><td><b>Code</b></td><td>
+    <img src="assets/stack/python.svg" alt="Python">
+    <img src="assets/stack/bash.svg" alt="Bash">
+    <img src="assets/stack/swift.svg" alt="Swift">
+    <img src="assets/stack/java.svg" alt="Java">
+    <img src="assets/stack/fastapi.svg" alt="FastAPI">
+    <img src="assets/stack/postgresql.svg" alt="PostgreSQL">
+  </td></tr>
+  <tr><td><b>AI</b></td><td>
+    <img src="assets/stack/claude.svg" alt="Claude">
+    <img src="assets/stack/chatgpt.svg" alt="ChatGPT">
+    <img src="assets/stack/deepseek.svg" alt="DeepSeek">
+    <img src="assets/stack/mcp.svg" alt="MCP">
+    <img src="assets/stack/langflow.svg" alt="Langflow">
+  </td></tr>
+</table>
 
-**Backend & Databases**<br>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+<sub>Also worked with: Loki · systemd · QEMU/KVM · SQLite · Cisco Packet Tracer · RAG · JUnit 5 · Playwright · Selenium · TypeScript / React · Flask · Redis · Kubernetes · GitHub Actions · Jenkins · Lua · C#</sub>
 
-**Infrastructure & Networking**<br>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white">
-<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white">
-<img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white">
-<img src="https://img.shields.io/badge/QEMU%2FKVM-FF6600?style=flat-square&logo=qemu&logoColor=white">
-<img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white">
-<img src="https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white">
-<img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white">
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white">
-<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white">
-
-**Testing**<br>
-<img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white">
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white">
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white">
-
-<sub>Also worked with in my projects: Swift / SwiftUI · TypeScript / React · Flask · Redis · Kubernetes · GitHub Actions · Jenkins · Lua (Hyprland configs, a bit of Roblox) · C# (a few Unity mechanics)</sub>
+<sub>Open source: patches in Telegram ([telegram-macos](https://github.com/TelegramMessenger/telegram-macos/pull/2802), [Loom](https://github.com/TelegramMessenger/Loom))</sub>
 
 ---
 
-### ✦ GitHub
-
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=funkovx&theme=github_dark" width="100%">
-</p>
-
----
-
-<p align="center">
-  <a href="https://t.me/funkovx"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="mailto:qfunkov@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://t.me/funkovx"><img src="assets/stack/telegram.svg" alt="Telegram"></a>
+  <a href="mailto:qfunkov@gmail.com"><img src="assets/stack/gmail.svg" alt="Gmail"></a>
 </p>
